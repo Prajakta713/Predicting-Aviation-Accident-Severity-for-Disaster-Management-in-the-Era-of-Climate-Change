@@ -67,3 +67,4 @@ gdown "https://drive.google.com/uc?id=1pt1cBg0N-5ROrGEyFkVkU9IPgwzKeHeN" -O seve
 
 # 5. Run the Streamlit app
 streamlit run app.py
+Open http://localhost:8501 in your browser after running the last command.
