@@ -5,7 +5,7 @@ It uses a trained ML pipeline and presents results in a **boarding-pass style UI
 
 ---
 
-## 🌟 Features  
+# 🌟 Features  
 
 - 🔍 Predicts accident severity class (**Low, Medium, High**)  
 - 🎫 Boarding-pass style result display (different PNG shown for each severity)  
@@ -14,16 +14,16 @@ It uses a trained ML pipeline and presents results in a **boarding-pass style UI
 - ☁️ Deployable to Streamlit Cloud / HuggingFace Spaces  
 
 ---
+# 📂 Project Structure
 
-## 📂 Project Structure  
-├── app.py                     # Main Streamlit app
-├── requirements.txt           # Dependencies
-├── target_label_encoder.joblib # Label encoder
-├── Low Risk.png               # Boarding pass for Low risk
-├── Medium Risk.png            # Boarding pass for Medium risk
-├── High Risk.png              # Boarding pass for High risk
-├── BG.png                     # Background image
-└── README.md                  # Project documentation
+- `app.py` — Main Streamlit app
+- `requirements.txt` — Dependencies
+- `target_label_encoder.joblib` — Label encoder
+- `Low Risk.png` — Boarding pass for Low risk
+- `Medium Risk.png` — Boarding pass for Medium risk
+- `High Risk.png` — Boarding pass for High risk
+- `BG.png` — Background image
+- `README.md` — Project documentation
 
 
 
@@ -32,7 +32,7 @@ They are downloaded from Google Drive when running the app.
 
 ---
 
-## 📥 Download Model  
+# 📥 Download Model  
 
 The trained model is hosted on Google Drive:  
 
@@ -42,7 +42,7 @@ In the app, this is automatically downloaded using `gdown` if not found locally.
 
 ---
 
-## ⚙️ Installation  
+# ⚙️ Installation  
 
 # 1. Clone repository and change directory
 git clone https://github.com/Prajakta713/Predicting-Aviation-Accident-Severity-for-Disaster-Management-in-the-Era-of-Climate-Change.git
