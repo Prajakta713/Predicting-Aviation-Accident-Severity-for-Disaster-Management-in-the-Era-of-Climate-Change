@@ -16,14 +16,15 @@ It uses a trained ML pipeline and presents results in a **boarding-pass style UI
 ---
 
 ## 📂 Project Structure  
-├── app.py # Main Streamlit app
-├── requirements.txt # Dependencies
+├── app.py                     # Main Streamlit app
+├── requirements.txt           # Dependencies
 ├── target_label_encoder.joblib # Label encoder
-├── Low Risk.png # Boarding pass for Low risk
-├── Medium Risk.png # Boarding pass for Medium risk
-├── High Risk.png # Boarding pass for High risk
-├── BG.png # Background image
-└── README.md # Project documentation
+├── Low Risk.png               # Boarding pass for Low risk
+├── Medium Risk.png            # Boarding pass for Medium risk
+├── High Risk.png              # Boarding pass for High risk
+├── BG.png                     # Background image
+└── README.md                  # Project documentation
+
 
 
 ⚠️ Note: The ML model (`severity_pipeline.pkl`) and dataset are large files and **not included** in the repo.  
