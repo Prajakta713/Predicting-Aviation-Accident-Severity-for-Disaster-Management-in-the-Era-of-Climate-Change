@@ -44,28 +44,32 @@ In the app, this is automatically downloaded using `gdown` if not found locally.
 
 # ⚙️ Installation  
 
-# 1. Clone repository and change directory
+## 1. Clone repository and change directory
 git clone https://github.com/Prajakta713/Predicting-Aviation-Accident-Severity-for-Disaster-Management-in-the-Era-of-Climate-Change.git
 cd Predicting-Aviation-Accident-Severity-for-Disaster-Management-in-the-Era-of-Climate-Change
 
-# 2. Create & activate a virtual environment
+## 2. Create & activate a virtual environment
 python -m venv venv
-# Windows (cmd):
+
+Windows (cmd):
 venv\Scripts\activate
-# Windows (PowerShell):
+
+Windows (PowerShell):
 .\venv\Scripts\Activate.ps1
-# macOS / Linux:
+
+macOS / Linux:
 source venv/bin/activate
 
-# 3. Install dependencies
+## 3. Install dependencies
 pip install -r requirements.txt
 
-# 4. Download trained model (one-time)
-# Install gdown if you don't have it:
+## 4. Download trained model (one-time)
+## Install gdown if you don't have it:
 pip install gdown
-# Download model from Google Drive (do this inside repo root)
+
+## Download model from Google Drive (do this inside repo root)
 gdown "https://drive.google.com/uc?id=1pt1cBg0N-5ROrGEyFkVkU9IPgwzKeHeN" -O severity_pipeline.pkl
 
-# 5. Run the Streamlit app
+## 5. Run the Streamlit app
 streamlit run app.py
 Open http://localhost:8501 in your browser after running the last command.
