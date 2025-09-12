@@ -1,13 +1,29 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import gdown
+
+# -------------------------------
+# Download model files from Google Drive
+# -------------------------------
+pipeline_url = "https://drive.google.com/uc?id=1pt1cBg0N-5ROrGEyFkVkU9IPgwzKeHeN"
+encoder_url = "https://drive.google.com/uc?id=1hiPRk9KxHbzqrd1qSFLEq2-d-lYibl3E"
+
+pipeline_file = "severity_pipeline.pkl"
+encoder_file = "target_label_encoder.joblib"
+
+gdown.download(pipeline_url, pipeline_file, quiet=False)
+gdown.download(encoder_url, encoder_file, quiet=False)
 
 # -------------------------------
 # Load trained pipeline & encoder
 # -------------------------------
-pipeline = joblib.load("severity_pipeline.pkl")
-label_encoder = joblib.load("target_label_encoder.joblib")
+pipeline = joblib.load(pipeline_file)
+label_encoder = joblib.load(encoder_file)
 
+# -------------------------------
+# Streamlit UI
+# -------------------------------
 st.set_page_config(page_title="SkyRisk - Aircraft Severity Predictor", layout="wide")
 st.title("SkyRisk - Aircraft Accident Severity Predictor")
 st.markdown(
@@ -110,3 +126,4 @@ if submit:
     for cls, prob in sorted(probabilities.items(), key=lambda x: x[1], reverse=True):
         st.progress(prob)
         st.write(f"**{cls}** → {prob:.2f}")
+
