@@ -2,7 +2,7 @@ import joblib
 import gdown
 
 url = "https://drive.google.com/file/d/1pt1cBg0N-5ROrGEyFkVkU9IPgwzKeHeN/view?usp=drive_link"
-output = "severity_pipeline.pkl"
+output = "https://drive.google.com/file/d/1hiPRk9KxHbzqrd1qSFLEq2-d-lYibl3E/view?usp=drive_link"
 gdown.download(url, output, quiet=False)
 
 pipeline = joblib.load(output)
